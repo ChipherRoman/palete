@@ -1,0 +1,5 @@
+{
+  "name": "paleto",
+  "description": "A minimalist, Unity-style 3D robot simulator in the browser using Three.js and a Component-based architecture.",
+  "requestFramePermissions": []
+}
